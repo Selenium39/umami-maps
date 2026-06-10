@@ -2,6 +2,8 @@
 
 A free, open-source **3D visitor globe widget** for your website, powered by your own [Umami](https://umami.is) analytics data.
 
+![UmamiMaps demo — light and dark themes](./docs/demo.gif)
+
 **ClustrMaps is down. RevolverMaps shut down in late 2024.** If you're looking for a ClustrMaps alternative or a RevolverMaps replacement — a rotating globe (visitor counter / hit map) that shows where your website visitors come from — this is it. Unlike those hosted services, UmamiMaps doesn't add yet another tracker to your site: it reuses the analytics you already collect with Umami, and it can never "go down" because you host it yourself.
 
 - 🌍 Rotating WebGL globe ([cobe](https://github.com/shuding/cobe), ~5KB) with visitor markers per country

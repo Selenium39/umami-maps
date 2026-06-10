@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UmamiMaps Demo</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 80px;
+      font-family: system-ui, sans-serif;
+      flex-wrap: wrap;
+    }
+    .panel { padding: 32px; border-radius: 16px; }
+    .light { background: #fff; color: #111; }
+    .dark { background: #0b0f1a; color: #eee; }
+    h2 { margin: 0 0 16px; font-size: 16px; text-align: center; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="panel light">
+    <h2>Light</h2>
+    <div id="globe-light"></div>
+  </div>
+  <div class="panel dark">
+    <h2>Dark</h2>
+    <div id="globe-dark"></div>
+  </div>
+
+  <script src="../dist/embed.global.js" data-endpoint="./data.json" data-target="#globe-light"></script>
+  <script>
+    // Second instance mounted programmatically via the global API
+    UmamiMaps.renderUmamiGlobe(document.getElementById("globe-dark"), {
+      endpoint: "./data.json",
+      dark: true,
+    });
+  </script>
+</body>
+</html>

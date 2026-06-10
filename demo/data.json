@@ -1,0 +1,18 @@
+{
+  "markers": [
+    { "location": [1.37, 103.8], "size": 0.1, "country": "SG", "visitors": 299 },
+    { "location": [35, 105], "size": 0.095, "country": "CN", "visitors": 215 },
+    { "location": [38, -97], "size": 0.094, "country": "US", "visitors": 203 },
+    { "location": [36, 138], "size": 0.085, "country": "JP", "visitors": 98 },
+    { "location": [22.25, 114.17], "size": 0.081, "country": "HK", "visitors": 74 },
+    { "location": [10, 8], "size": 0.072, "country": "NG", "visitors": 36 },
+    { "location": [20, 77], "size": 0.066, "country": "IN", "visitors": 23 },
+    { "location": [51, 9], "size": 0.06, "country": "DE", "visitors": 18 },
+    { "location": [46, 2], "size": 0.055, "country": "FR", "visitors": 12 },
+    { "location": [-27, 133], "size": 0.05, "country": "AU", "visitors": 9 },
+    { "location": [-10, -55], "size": 0.045, "country": "BR", "visitors": 6 },
+    { "location": [54, -2], "size": 0.04, "country": "GB", "visitors": 4 }
+  ],
+  "totalVisitors": 997,
+  "totalCountries": 12
+}
